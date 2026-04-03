@@ -1,0 +1,197 @@
+{
+    "id": "lesson1",
+    "module": 1,
+    "title": "Module 1 : Structure & Méthodologie",
+    "description": "Les fondations de votre réussite au Master-FR.",
+    "steps": [
+        {
+            "id": "m1_intro",
+            "type": "theory",
+            "title": "Bienvenue sur Master-FR",
+            "content": "<p class='mb-4'>Le Test d'Évaluation de Français (TEF) est une épreuve internationale normalisée. Master-FR vous aide à atteindre les niveaux C1/C2 grâce à un entraînement rigoureux.</p><div class='p-4 bg-brand-50 dark:bg-brand-900/20 border border-brand-100 dark:border-brand-800 rounded-2xl mb-4'><h4 class='font-bold text-brand-800 dark:text-brand-400 text-[10px] uppercase tracking-wider mb-2'>Note Juridique</h4><p class='text-brand-700 dark:text-brand-300 text-xs'>Master-FR n'est pas affilié à la CCI Paris. Ce contenu est un outil de préparation indépendant.</p></div>"
+        },
+        {
+            "id": "m1_1",
+            "type": "theory",
+            "title": "Les Épreuves du TEF Canada",
+            "content": "<p class='mb-6'>Pour l'immigration au Canada, vous devez passer 4 épreuves :</p><div class='grid grid-cols-2 gap-4'><div class='p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700'><p class='text-xs font-black text-slate-400 dark:text-slate-500 mb-1'>CE</p><p class='text-sm font-bold dark:text-white'>Compréhension Écrite</p></div><div class='p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700'><p class='text-xs font-black text-slate-400 dark:text-slate-500 mb-1'>CO</p><p class='text-sm font-bold dark:text-white'>Compréhension Orale</p></div><div class='p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700'><p class='text-xs font-black text-slate-400 dark:text-slate-500 mb-1'>EE</p><p class='text-sm font-bold dark:text-white'>Expression Écrite</p></div><div class='p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700'><p class='text-xs font-black text-slate-400 dark:text-slate-500 mb-1'>EO</p><p class='text-sm font-bold dark:text-white'>Expression Orale</p></div></div>"
+        },
+        {
+            "id": "m1_q1",
+            "type": "quiz",
+            "title": "Épreuves Canada",
+            "question": "Quelle épreuve parmi celles-ci n'est PAS obligatoire pour le dossier TEF Canada ?",
+            "options": [
+                "Compréhension Écrite",
+                "Lexique et Structure",
+                "Expression Orale",
+                "Compréhension Orale"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Pour le Canada, seule la triade CE/CO/EE/EO est requise. Le Lexique et Structure (LS) est pour le TEF 'Tout Public' ou certains dossiers spécifiques.",
+            "xpReward": 10
+        },
+        {
+            "id": "m1_2",
+            "type": "theory",
+            "title": "Le Barème Stratégique",
+            "content": "<p class='mb-6'>Au Master-FR, nous insistons sur le risque :</p><div class='space-y-3'><div class='flex justify-between items-center p-4 bg-brand-50 dark:bg-brand-900/20 border border-brand-200 dark:border-brand-800 rounded-2xl'><span class='font-bold text-brand-800 dark:text-brand-300'>Bonne réponse</span><span class='font-black text-brand-600'>+3</span></div><div class='flex justify-between items-center p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-2xl'><span class='font-bold text-red-800 dark:text-red-300'>Erreur</span><span class='font-black text-red-600'>-1</span></div><div class='flex justify-between items-center p-4 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl'><span class='font-bold text-slate-800 dark:text-slate-300'>Omission</span><span class='font-black text-slate-600'>0</span></div></div>"
+        },
+        {
+            "id": "m1_q2",
+            "type": "quiz",
+            "title": "Calcul de points",
+            "question": "Si vous répondez à 10 questions : 8 bonnes, 1 fausse, 1 vide. Quel est votre score ?",
+            "options": [
+                "23 points",
+                "24 points",
+                "30 points",
+                "22 points"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "(8 x 3) - 1 + 0 = 23 points.",
+            "xpReward": 20
+        },
+        {
+            "id": "m1_3",
+            "type": "theory",
+            "title": "Niveau NCLC 7 (Le Seuil Immigration)",
+            "content": "<p class='mb-4'>Pour obtenir les points maximum au Canada, vous visez souvent le niveau **NCLC 7** (B2+).</p><ul class='space-y-4'><li class='p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700'><p class='text-xs font-bold text-brand-600 mb-1'>OBJECTIF SCORE</p><p class='text-lg font-black dark:text-white'>Env. 450+ / 699 en CE</p></li></ul>"
+        },
+        {
+            "id": "m1_q3",
+            "type": "quiz",
+            "title": "Niveau CECR",
+            "question": "À quel niveau européen correspond globalement le NCLC 7 ?",
+            "options": [
+                "B1",
+                "B2",
+                "C1",
+                "C2"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le NCLC 7 est la porte d'entrée du niveau B2 (Intermédiaire Avancé/Indépendant).",
+            "xpReward": 15
+        },
+        {
+            "id": "m1_4",
+            "type": "theory",
+            "title": "Confidentialité & Données",
+            "content": "<p class='mb-4'>Master-FR respecte votre vie privée. </p><div class='p-5 bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800 rounded-3xl'><p class='text-xs font-medium text-blue-800 dark:text-blue-300 leading-relaxed italic'>« Toutes vos performances (XP, scores, progression) sont stockées dans le cache de votre navigateur (Cookies/LocalStorage). Aucune donnée n'est transmise à nos serveurs ou à des tiers. »</p></div>"
+        },
+        {
+            "id": "m1_q4",
+            "type": "quiz",
+            "title": "Stockage local",
+            "question": "Que se passe-t-il si vous videz le cache de votre navigateur ?",
+            "options": [
+                "Votre compte est supprimé sur nos serveurs.",
+                "Votre progression Master-FR est réinitialisée à zéro.",
+                "Rein, les données sont dans le Cloud."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Puisque tout est local, supprimer les données du site dans votre navigateur effacera votre XP et vos leçons terminées.",
+            "xpReward": 10
+        },
+        {
+            "id": "m1_5",
+            "type": "theory",
+            "title": "Consignes de Salles",
+            "content": "<p class='mb-4 text-slate-600 dark:text-slate-400'>Lors de l'examen réel, certaines règles sont strictes :</p><div class='bg-slate-900 p-6 rounded-3xl text-slate-300 shadow-2xl'><ul class='space-y-4'><li class='flex items-start'><i class='fa-solid fa-circle-xmark text-red-500 mt-1 mr-3'></i><span>Pas de téléphone (même éteint).</span></li><li class='flex items-start'><i class='fa-solid fa-circle-xmark text-red-500 mt-1 mr-3'></i><span>Pas de dictionnaire ni de notes.</span></li><li class='flex items-start'><i class='fa-solid fa-circle-check text-brand-500 mt-1 mr-3'></i><span>Sortie autorisée seulement après 30 min (si autorisé).</span></li></ul></div>"
+        },
+        {
+            "id": "m1_q5",
+            "type": "quiz",
+            "title": "Matériel interdit",
+            "question": "Peut-on utiliser un correcteur (blanco) sur la fiche optique ?",
+            "options": [
+                "Oui, pour effacer proprement.",
+                "Non, cela bloque le lecteur automatique.",
+                "Seulement pour les épreuves de production."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le correcteur liquide peut endommager le lecteur optique ou rendre la fiche illisible. Utilisez les zones de correction prévues ou demandez une nouvelle fiche.",
+            "xpReward": 10
+        },
+        {
+            "id": "m1_6",
+            "type": "theory",
+            "title": "Pause entre épreuves",
+            "content": "<p class='mb-4'>Au Master-FR, nous simulons la fatigue. En situation réelle, les épreuves s'enchaînent souvent avec des pauses très courtes (10-15 min).</p><div class='p-4 border border-slate-100 dark:border-slate-800 rounded-2xl text-xs text-slate-500 dark:text-slate-400'><p>Conseil d'expert : Hydratez-vous et ne repensez pas à l'épreuve précédente. Concentrez-vous sur la suivante.</p></div>"
+        },
+        {
+            "id": "m1_q6",
+            "type": "quiz",
+            "title": "État d'esprit",
+            "question": "Que faire si vous pensez avoir raté la première épreuve (CE) ?",
+            "options": [
+                "Abandonner l'examen.",
+                "Rester focalisé sur l'épreuve suivante (CO).",
+                "Essayer de négocier avec le surveillant."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Chaque module est indépendant. Un mauvais score en CE peut être compensé par de très bons résultats ailleurs selon votre dossier.",
+            "xpReward": 10
+        },
+        {
+            "id": "m1_7",
+            "type": "theory",
+            "title": "TEF sur Ordinateur (e-TEF)",
+            "content": "<p class='mb-4'>La plupart des centres proposent la version numérique :</p><ul class='space-y-3'><li class='p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border-l-4 border-accent-500 font-bold'>Résultats plus rapides (souvent immédiats pour CO/CE).</li><li class='p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border-l-4 border-accent-500 font-bold'>Interface simple (clics souris).</li><li class='p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border-l-4 border-accent-500 font-bold'>Casque audio individuel fourni.</li></ul>"
+        },
+        {
+            "id": "m1_q7",
+            "type": "quiz",
+            "title": "Format Numérique",
+            "question": "Peut-on revenir en arrière sur une question déjà validée en CO numérique ?",
+            "options": [
+                "Oui, à tout moment.",
+                "Non, une fois l'écoute terminée et validée, c'est définitif.",
+                "Seulement si le surveillant l'autorise."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "En CO, le flux est continu. Une fois la question passée, on ne peut pas revenir en arrière contrairement à la CE ou LS.",
+            "xpReward": 15
+        },
+        {
+            "id": "m1_8",
+            "type": "theory",
+            "title": "Identité et Photo",
+            "content": "<p class='mb-4 text-slate-600 dark:text-slate-400'>Une photo de vous sera prise le jour de l'examen :</p><div class='p-5 bg-slate-100 dark:bg-slate-800 rounded-3xl border border-slate-200 dark:border-slate-700 italic leading-relaxed text-sm'><p>Cette photo apparaîtra sur votre attestation officielle. Assurez-vous d'avoir une pièce d'identité valide (Passeport recommandé) originale et non une photocopie.</p></div>"
+        },
+        {
+            "id": "m1_q8",
+            "type": "quiz",
+            "title": "Document d'identité",
+            "question": "Que se passe-t-il si vous oubliez votre pièce d'identité ?",
+            "options": [
+                "Vous pouvez passer l'examen et l'apporter le lendemain.",
+                "L'accès à la salle vous est refusé sans remboursement.",
+                "Une simple attestation sur l'honneur suffit."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "La vérification d'identité est cruciale pour la validité du diplôme Master-FR/TEF.",
+            "xpReward": 10
+        },
+        {
+            "id": "m1_9",
+            "type": "theory",
+            "title": "Délai de Représentation",
+            "content": "<p class='mb-4'>Si vous échouez ou souhaitez améliorer votre score :</p><div class='p-6 bg-brand-600 text-white rounded-3xl shadow-lg font-black text-center uppercase tracking-widest leading-tight'><p>Un délai de 30 jours est obligatoire entre deux passations d'une même épreuve TEF.</p></div>"
+        },
+        {
+            "id": "m1_q9",
+            "type": "quiz",
+            "title": "Nouvelle tentative",
+            "question": "Si j'ai passé le TEF le 1er Avril, quand puis-je le repasser ?",
+            "options": [
+                "Le 2 Avril.",
+                "Le 15 Avril.",
+                "À partir du 1er Mai."
+            ],
+            "correctAnswerIndex": 2,
+            "explanation": "Le délai de carence est strictement de 30 jours calendaires.",
+            "xpReward": 10
+        }
+    ]
+}

@@ -1,0 +1,228 @@
+{
+    "id": "lesson5",
+    "module": 5,
+    "title": "Module 5 : Expression Écrite & Orale",
+    "description": "Apprenez à rédiger, argumenter et convaincre avec les meilleures stratégies du manuel.",
+    "steps": [
+        {
+            "id": "m5_intro",
+            "type": "theory",
+            "title": "EE Sect A : Le Fait Divers (Mécanisme)",
+            "content": "<p class='mb-6'>Vous devez rédiger la suite d'un article à partir de deux éléments (Le Quoi et le Où) :</p><div class='p-6 bg-slate-900 border-t-4 border-brand-500 rounded-3xl text-sm leading-relaxed text-slate-100 shadow-xl mb-4 italic leading-relaxed'><p>« Un chien a sauvé son maître de la noyade dans la Seine hier après-midi. »</p></div><div class='p-4 bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-xl mb-4 italic text-xs text-slate-600 dark:text-yellow-400'><p>Objectif : Inventer les circonstances, causes et conséquences (80 mots mini).</p></div>"
+        },
+        {
+            "id": "m5_q1",
+            "type": "quiz",
+            "title": "Structure Fait Divers",
+            "question": "Quel temps verbal est le plus approprié pour relater les faits passés ?",
+            "options": [
+                "Présent de l'indicatif",
+                "Passé composé et Imparfait",
+                "Futur simple"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le récit d'événements s'appuie sur le Passé Composé (action) et l'Imparfait (description).",
+            "xpReward": 15
+        },
+        {
+            "id": "m5_1",
+            "type": "theory",
+            "title": "EE Sect B : La Lettre Argumentée",
+            "content": "<p class='mb-4'>Sujet : Écrire au maire pour s'opposer à la construction d'un centre commercial.</p><div class='p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm'><p class='text-xs font-black text-brand-600 mb-2'>STRATÉGIE MASTER-FR :</p><p class='text-sm text-slate-700 dark:text-slate-300 leading-relaxed italic'>Introduisez votre propos, exposez 3 arguments liés (écologie, bruit, petits commerces) et terminez par une conclusion polie.</p></div>"
+        },
+        {
+            "id": "m5_q2",
+            "type": "quiz",
+            "title": "Connecteurs Logiques",
+            "question": "Lequel de ces mots sert à introduire un nouvel argument ?",
+            "options": [
+                "Cependant",
+                "De surcroît",
+                "En revanche",
+                "Finalement"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "'De surcroît' ou 'Par ailleurs' permettent d'ajouter une idée supplémentaire.",
+            "xpReward": 20
+        },
+        {
+            "id": "m5_2",
+            "type": "theory",
+            "title": "EO Sect A : La Recherche d'Info",
+            "content": "<p class='mb-4'>Exemple : Vous téléphonez pour vous renseigner sur un cours de yoga.</p><div class='p-6 bg-blue-100 dark:bg-blue-900/30 border-2 border-blue-400 rounded-3xl text-blue-900 dark:text-blue-200 text-center font-bold shadow-xl mb-4 italic leading-tight uppercase tracking-widest'>« Préparez 10 questions précises : <br> Prix, horaires, matériel, niveau requis... »</div>"
+        },
+        {
+            "id": "m5_q3",
+            "type": "quiz",
+            "title": "Art de la Question",
+            "question": "Quelle question est la plus formelle et correcte ?",
+            "options": [
+                "C'est combien le prix ?",
+                "Pourriez-vous m'indiquer le tarif des cours ?",
+                "Y'a des tapis là-bas ?"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "L'inversion sujet-verbe ou l'utilisation de 'Pourriez-vous' est préférable pour une épreuve officielle.",
+            "xpReward": 15
+        },
+        {
+            "id": "m5_3",
+            "type": "theory",
+            "title": "EO Sect B : Convaincre un ami",
+            "content": "<p class='mb-4'>Situation : Convaincre un ami de partir en voyage en stop.</p><div class='space-y-3'><div class='p-4 bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center'><i class='fa-solid fa-lightbulb text-yellow-500 mr-4'></i><span>Anticipez ses peurs (danger, météo).</span></div><div class='p-4 bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center'><i class='fa-solid fa-lightbulb text-yellow-500 mr-4'></i><span>Valorisez l'aventure et l'économie.</span></div></div>"
+        },
+        {
+            "id": "m5_q4",
+            "type": "quiz",
+            "title": "Technique de Conviction",
+            "question": "Si l'ami dit : 'C'est trop dangereux'. Que répondre ?",
+            "options": [
+                "T'as raison, on ne le fait pas.",
+                "C'est faux, tu ne sais pas de quoi tu parles.",
+                "Je comprends ton inquiétude, mais nous serons deux et choisirons nos conducteurs attentivement."
+            ],
+            "correctAnswerIndex": 2,
+            "explanation": "Valider le sentiment de l'interlocuteur avant d'apporter un contre-argument est une clé du Master-FR.",
+            "xpReward": 25
+        },
+        {
+            "id": "m5_4",
+            "type": "theory",
+            "title": "EE : Gestion du Temps",
+            "content": "<p class='mb-4'>Vous avez 60 minutes pour les deux sections (A et B).</p><div class='p-5 border border-slate-200 dark:border-slate-700 rounded-3xl italic text-slate-600 dark:text-slate-400 mb-4 leading-relaxed'><p>Conseil Master-FR : Ne passez pas plus de 15 min sur la Section A (Fait divers) pour garder 45 min pour la Section B (Lettre argumentative).</p></div>"
+        },
+        {
+            "id": "m5_q5",
+            "type": "quiz",
+            "title": "Répartition Temps",
+            "question": "Quelle épreuve demande le plus d'efforts de structure et de vocabulaire ?",
+            "options": [
+                "Section A (80 mots)",
+                "Section B (200 mots)"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "La Section B pèse plus lourd dans la note finale et exige une construction argumentative complexe.",
+            "xpReward": 10
+        },
+        {
+            "id": "m5_5",
+            "type": "theory",
+            "title": "Les formules de politesse",
+            "content": "<p class='mb-4'>Pour clore une lettre formelle :</p><div class='p-6 bg-slate-100 dark:bg-slate-800 border-l-4 border-slate-200 rounded-xl text-slate-700 dark:text-slate-300 italic mb-4 leading-relaxed'><p>« Je vous prie d'agréer, Monsieur le Maire, l'expression de mes salutations distinguées. »</p></div>"
+        },
+        {
+            "id": "m5_q6",
+            "type": "quiz",
+            "title": "Salutations",
+            "question": "Peut-on utiliser 'Cordialement' dans une lettre officielle au TEF Canada ?",
+            "options": [
+                "Oui, c'est moderne et court.",
+                "Non, c'est trop informel.",
+                "Seulement pour les amis."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Privilégiez les formes longues de politesse pour démontrer votre maîtrise du protocole épistolaire français.",
+            "xpReward": 15
+        },
+        {
+            "id": "m5_6",
+            "type": "theory",
+            "title": "EE Sect B : La Réfutation",
+            "content": "<p class='mb-4'>Pour une note élevée, vous devez réfuter un argument adverse :</p><div class='p-6 bg-slate-900 border-l-4 border-accent-500 rounded-2xl text-slate-100 italic leading-relaxed mb-4'><p>« Certes, le projet est coûteux, mais il générera des emplois locaux qui rentabiliseront l'investissement en moins de deux ans. »</p></div>"
+        },
+        {
+            "id": "m5_q7",
+            "type": "quiz",
+            "title": "Art du Contre-argument",
+            "question": "Quelle structure est utilisée ici ?",
+            "options": [
+                "Addition simple",
+                "Concession suivie d'une opposition (Certes... mais)",
+                "Conclusion finale"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le 'Certes' reconnaît un point faible pour mieux introduire un point fort avec 'mais'.",
+            "xpReward": 25
+        },
+        {
+            "id": "m5_7",
+            "type": "theory",
+            "title": "EO Sect A : Le tutoiement ?",
+            "content": "<p class='mb-4'>Pendant l'entretien oral Sect A :</p><div class='p-5 bg-red-50 dark:bg-red-900/10 border-2 border-red-500 rounded-3xl text-red-900 dark:text-red-400 font-bold text-center mb-4'><p>« Ne tutoyez JAMAIS l'examinateur, même s'il joue le rôle d'un vendeur ou d'un ami. Restez au 'VOUVOIEMENT' sauf consigne explicite contraire dans le sujet. »</p></div>"
+        },
+        {
+            "id": "m5_q8",
+            "type": "quiz",
+            "title": "Politesse Examen",
+            "question": "Comment s'adresser à l'examinateur ?",
+            "options": [
+                "Salut, ça va ?",
+                "Bonjour Monsieur, je vous appelle pour...",
+                "Dis-moi, c'est combien ?"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le vouvoiement est la règle d'or pour le TEF Canada.",
+            "xpReward": 10
+        },
+        {
+            "id": "m5_8",
+            "type": "theory",
+            "title": "EE : Vocabulaire de la ville",
+            "content": "<p class='mb-4'>Mots clés pour vos lettres au Maire :</p><ul class='grid grid-cols-2 gap-2 text-xs font-bold uppercase tracking-tight'><li class='p-3 bg-slate-100 dark:bg-slate-800 rounded'>Infrastructures</li><li class='p-3 bg-slate-100 dark:bg-slate-800 rounded'>Nuisances sonores</li><li class='p-3 bg-slate-100 dark:bg-slate-800 rounded'>Urbanisme</li><li class='p-3 bg-slate-100 dark:bg-slate-800 rounded'>Citoyenneté</li></ul>"
+        },
+        {
+            "id": "m5_q9",
+            "type": "quiz",
+            "title": "Lexique Municipal",
+            "question": "Quel mot désigne un 'problème de bruit' ?",
+            "options": [
+                "Pollution visuelle",
+                "Nuisance sonore",
+                "Dégradation urbaine"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Nuisance sonore est le terme technique correct.",
+            "xpReward": 15
+        },
+        {
+            "id": "m5_9",
+            "type": "theory",
+            "title": "EO Sect B : Relancer l'ami",
+            "content": "<p class='mb-4'>L'examinateur va résister : 'Je n'ai pas d'argent'.</p><div class='p-5 bg-brand-50 dark:bg-brand-900/20 border border-brand-500 rounded-2xl italic leading-relaxed mb-4'><p>« Je comprends, mais justement, cette activité est totalement gratuite ce week-end ! Tu ne perdras rien à essayer. »</p></div>"
+        },
+        {
+            "id": "m5_q10",
+            "type": "quiz",
+            "title": "Maîtrise de la Relance",
+            "question": "Quel est l'objectif de cette réponse ?",
+            "options": [
+                "Se fâcher avec l'ami.",
+                "Lever un frein financier.",
+                "Changer de sujet."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "En proposant la gratuité, vous éliminez l'obstacle mentionné.",
+            "xpReward": 20
+        },
+        {
+            "id": "m5_10",
+            "type": "theory",
+            "title": "EE : La relecture finale",
+            "content": "<p class='mb-4'>Gardez 5 minutes pour traquer :</p><ul class='space-y-2'><li class='p-3 bg-slate-50 dark:bg-slate-800 rounded-lg'>L'accord des adjectifs</li><li class='p-3 bg-slate-50 dark:bg-slate-800 rounded-lg'>La conjugaison (er/é)</li><li class='p-3 bg-slate-50 dark:bg-slate-800 rounded-lg'>La ponctuation</li></ul>"
+        },
+        {
+            "id": "m5_q11",
+            "type": "quiz",
+            "title": "Auto-Correction",
+            "question": "Quelle faute est la plus grave au TEF ?",
+            "options": [
+                "Une virgule oubliée",
+                "Un barbarisme (inventer un mot)",
+                "Une majuscule manquante"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Inventer des mots (barbarismes) montre une lacune sévère de lexique.",
+            "xpReward": 30
+        }
+    ]
+}

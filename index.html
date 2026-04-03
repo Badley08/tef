@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr" class="bg-gray-50 text-gray-900">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Master-FR | Préparation TEF Canada, IRN & Québec - Exercices Gratuits</title>
+    <meta name="description" content="Réussissez votre test de français avec Master-FR. Entraînement au TEF Canada, IRN et Québec. Simulations réelles, fiches de vocabulaire et conseils d'experts pour votre immigration.">
+    
+    <meta name="keywords" content="Master-FR, TEF Canada, TEF IRN, TEFAQ, préparation test de français, immigration Canada, naturalisation française, examen de français en ligne, entraînement TEF gratuit, épreuves TEF, score TEF, CLB 7 français">
+    
+    <meta name="author" content="Master-FR">
+    <link rel="canonical" href="https://www.master-fr.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.master-fr.com/">
+    <meta property="og:title" content="Master-FR | Votre succès au TEF commence ici">
+    <meta property="og:description" content="Préparez le TEF Canada et IRN avec nos outils interactifs. 100% conçu pour la réussite de votre projet d'immigration.">
+    <meta property="og:image" content="https://www.master-fr.com/master-fr.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.master-fr.com/master-fr.png">
+
+    <link rel="icon" type="image/png" href="master-fr.png">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Play CDN (Custom Config) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            900: '#064e3b'
+                        },
+                        accent: {
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="antialiased min-h-screen bg-slate-50 dark:bg-slate-900 transition-colors duration-500">
+
+    <!-- Navbar / Progress Area -->
+    <header class="fixed top-0 w-full z-50">
+        <div class="max-w-3xl mx-auto px-6 h-20 flex items-center justify-between">
+            <button id="menu-btn" class="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-all p-3 -ml-3 rounded-2xl hover:bg-slate-100/50 dark:hover:bg-slate-800/50">
+                <i class="fa-solid fa-bars-staggered text-xl"></i>
+            </button>
+            
+            <div class="flex-1 mx-6 flex flex-col items-center">
+                <h1 class="sr-only">Master-FR : Comment réussir le TEF Canada</h1>
+                <img src="master-fr.png" alt="Master-FR Logo" class="h-8 mb-2 dark:brightness-110">
+                <div class="w-full max-w-[200px]">
+                    <div class="flex justify-between text-[8px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest mb-1">
+                        <span id="lesson-title-display">Initialisation</span>
+                        <span id="progress-text">0%</span>
+                    </div>
+                    <div class="w-full bg-slate-200/50 dark:bg-slate-800/50 rounded-full h-1 overflow-hidden">
+                        <div id="progress-bar" class="h-full rounded-full transition-all duration-700 w-0"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center space-x-3">
+                <button id="theme-toggle" class="w-10 h-10 rounded-xl bg-slate-100/50 dark:bg-slate-800/50 text-slate-500 dark:text-slate-400 flex items-center justify-center hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-moon dark:hidden"></i>
+                    <i class="fa-solid fa-sun hidden dark:block text-yellow-400"></i>
+                </button>
+                <div class="flex items-center text-accent-700 dark:text-accent-400 font-extrabold bg-blue-50/50 dark:bg-blue-900/20 backdrop-blur-sm border border-blue-100/50 dark:border-blue-800/50 py-1.5 px-4 rounded-2xl shadow-sm">
+                    <i class="fa-solid fa-bolt text-yellow-500 mr-2"></i>
+                    <span id="xp-display">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Sidebar Menu -->
+    <div id="sidebar" class="fixed inset-y-0 left-0 w-80 shadow-2xl transform -translate-x-full transition-transform duration-500 z-[60] flex flex-col bg-white dark:bg-slate-950 border-r border-slate-100 dark:border-slate-800">
+        <div class="p-8 border-b border-slate-100 dark:border-slate-800 flex justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-black text-slate-900 dark:text-white tracking-tight">Master-FR</h2>
+                <p class="text-[10px] text-brand-600 dark:text-brand-400 font-bold uppercase tracking-widest">Expert Préparation TEF</p>
+            </div>
+            <button id="close-menu-btn" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-400 hover:text-slate-600 dark:hover:text-white transition-all flex items-center justify-center">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+        
+        <div class="p-6 flex-1 overflow-y-auto" id="lesson-list">
+            <!-- Dynamically populated lessons -->
+        </div>
+
+        <div class="p-6 bg-slate-50 dark:bg-slate-900/50 border-t border-slate-100 dark:border-slate-800 space-y-4">
+            <button id="btn-privacy" class="text-[10px] text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 font-bold uppercase tracking-widest block w-full text-left">
+                <i class="fa-solid fa-shield-halved mr-2"></i> Confidentialité
+            </button>
+            <p class="text-[9px] text-slate-400 leading-relaxed font-medium">
+                Master-FR n'est pas affilié à la CCI Paris. Les données sont stockées localement.
+            </p>
+        </div>
+    </div>
+    <!-- Overlay -->
+    <div id="sidebar-overlay" class="fixed inset-0 bg-slate-900/40 backdrop-blur-md z-[55] hidden opacity-0 transition-opacity duration-500"></div>
+
+    <!-- Main Content Area -->
+    <main class="pt-28 pb-32 px-6 max-w-xl mx-auto w-full min-h-screen flex flex-col items-center">
+        
+        <!-- Loading State -->
+        <div id="loading-spinner" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-slate-50 dark:bg-slate-900">
+            <div class="w-12 h-12 border-4 border-slate-200 dark:border-slate-700 border-t-brand-600 rounded-full animate-spin mb-4"></div>
+            <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Master-FR prépare votre succès...</p>
+        </div>
+
+        <!-- Card Container -->
+        <div id="card-container" class="w-full relative">
+            <!-- Cards will be injected here by JS -->
+        </div>
+
+    </main>
+
+    <!-- Bottom Action Bar -->
+    <footer class="fixed bottom-0 w-full bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-t border-slate-100 dark:border-slate-800 px-6 py-4 z-40">
+        <div class="max-w-xl mx-auto">
+            <div id="feedback-area" class="w-full mb-3 hidden">
+                <!-- Correct/Incorrect logic text -->
+            </div>
+            <button id="next-btn" class="w-full py-3.5 px-8 rounded-2xl font-black shadow-xl transition-all flex justify-center items-center group disabled:opacity-30 disabled:cursor-not-allowed">
+                <span>DÉMARRER</span>
+                <i class="fa-solid fa-chevron-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+        </div>
+    </footer>
+
+
+
+    <!-- App Logic (ES Module) -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

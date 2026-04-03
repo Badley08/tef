@@ -1,0 +1,425 @@
+{
+    "id": "lesson2",
+    "module": 2,
+    "title": "Module 2 : Compréhension Écrite (CE)",
+    "description": "Exploitez les documents courts et longs avec les astuces Master-FR.",
+    "steps": [
+        {
+            "id": "m2_intro",
+            "type": "theory",
+            "title": "Sect A : Documents de la vie réelle",
+            "content": "<p class='mb-6'>Au Master-FR, nous analysons des documents simples mais trompeurs :</p><div class='p-6 bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 rounded-2xl font-mono text-slate-800 dark:text-yellow-100 shadow-inner mb-4 italic leading-snug'>« Bonjour, Gabin est né à 8h30. 3,420 kg. »</div><div class='p-6 bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-400 rounded-2xl font-mono text-slate-800 dark:text-blue-100 shadow-inner mb-4 italic leading-snug'>« Lavage à 30°, pas de chlore. »</div>"
+        },
+        {
+            "id": "m2_q1",
+            "type": "quiz",
+            "title": "Document Gabin",
+            "question": "Quelle est la nature du premier document ?",
+            "options": [
+                "Un message de bienvenue professionnel.",
+                "Un faire-part de naissance.",
+                "Un certificat de poids à la poste."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Les détails (prénom, heure, poids) indiquent sans équivoque une naissance.",
+            "xpReward": 10
+        },
+        {
+            "id": "m2_1",
+            "type": "theory",
+            "title": "Sect A : Signalisation Urbaine",
+            "content": "<p class='mb-4 text-slate-600 dark:text-slate-400'>Lisez ce panneau à l'entrée d'une copropriété :</p><div class='p-6 bg-orange-100 dark:bg-orange-900/30 border-2 border-orange-400 rounded-3xl font-bold text-orange-900 dark:text-orange-300 text-center uppercase tracking-widest shadow-xl mb-4 italic leading-tight'>« Stationnement interdit. Accès pompiers 24h/24. <br> Amende et mise en fourrière. »</div>"
+        },
+        {
+            "id": "m2_q2",
+            "type": "quiz",
+            "title": "Sécurité Incendie",
+            "question": "Pourquoi le stationnement est-il interdit ici ?",
+            "options": [
+                "Pour laisser passer les clients.",
+                "Pour garantir l'accès aux secours en cas d'urgence.",
+                "Parce que le parking est payant."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "La mention 'Accès pompiers' justifie l'interdiction pour des raisons de sécurité publique.",
+            "xpReward": 15
+        },
+        {
+            "id": "m2_2",
+            "type": "theory",
+            "title": "Sect B : L'Article de Presse (Structure)",
+            "content": "<p class='mb-6'>Identifiez l'objectif de l'auteur dans cet extrait :</p><div class='p-6 bg-slate-100 dark:bg-slate-800 rounded-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 mb-4'><p>« La ville a décidé de bannir les trottinettes électriques du centre. Une mesure radicale qui divise les citadins mais vise à réduire les accidents de 30%. »</p></div>"
+        },
+        {
+            "id": "m2_q3",
+            "type": "quiz",
+            "title": "Intention de l'auteur",
+            "question": "Quelle est l'intention principale de ce texte ?",
+            "options": [
+                "Informer d'une nouvelle réglementation.",
+                "Promouvoir la vente de trottinettes.",
+                "Inviter à une manifestation politique.",
+                "Exprimer un sentiment personnel."
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Le texte présente un fait (le bannissement) et ses raisons (sécurité).",
+            "xpReward": 20
+        },
+        {
+            "id": "m2_3",
+            "type": "theory",
+            "title": "Sect C : Logique - Textes à trous (Stratégies)",
+            "content": "<p class='mb-4'>Cherchez le lien logico-sémantique :</p><div class='p-5 border border-slate-200 dark:border-slate-700 rounded-2xl italic text-slate-600 dark:text-slate-400 mb-4 leading-relaxed'><p>« L'entreprise a connu une forte croissance. [...]. En conséquence, elle emménage dans de nouveaux locaux. »</p></div>"
+        },
+        {
+            "id": "m2_q4",
+            "type": "quiz",
+            "title": "Lien Logique",
+            "question": "Quelle phrase complète ce texte ?",
+            "options": [
+                "Il a neigé toute la nuit.",
+                "L'effectif a doublé en six mois.",
+                "Elle a perdu ses dossiers hier.",
+                "Les prix de l'immobilier chutent."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "L'augmentation de l'effectif explique logiquement le besoin de nouveaux locaux.",
+            "xpReward": 25
+        },
+        {
+            "id": "m2_4",
+            "type": "theory",
+            "title": "Sect C : Réorganisation de phrases",
+            "content": "<p class='mb-4'>Remettez ces 3 étapes dans l'ordre de l'exemple du manuel :</p><ol class='space-y-3 text-xs font-bold text-slate-700 dark:text-slate-400 bg-slate-100 dark:bg-slate-900/50 p-6 rounded-2xl list-decimal list-inside shadow-inner'><li>Elle cherchait un emploi depuis longtemps.</li><li>Marie a finalement été recrutée par une agence.</li><li>Elle a passé trois entretiens cette semaine.</li></ol>"
+        },
+        {
+            "id": "m2_q5",
+            "type": "quiz",
+            "title": "Ordre Chronologique",
+            "question": "Quel est l'ordre logique de ce récit ?",
+            "options": [
+                "1 - 2 - 3",
+                "1 - 3 - 2",
+                "3 - 1 - 2",
+                "2 - 3 - 1"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le besoin (1) précède les entretiens (3), qui mènent au résultat final (2).",
+            "xpReward": 30
+        },
+        {
+            "id": "m2_5",
+            "type": "theory",
+            "title": "Sect B : Analyse de documents administratifs",
+            "content": "<p class='mb-4'>Consultez cet avis de passage :</p><div class='p-6 bg-slate-800 rounded-3xl text-white shadow-2xl mb-4'><div class='flex justify-between items-center mb-4'><h6 class='font-black uppercase tracking-widest text-[10px] text-slate-500'>Service des Eaux</h6><i class='fa-solid fa-droplet text-blue-400'></i></div><p class='text-xs italic leading-relaxed text-slate-400 mb-4'>« Nous sommes passés pour le relevé de compteur. Vous étiez absent. Veuillez nous communiquer vos chiffres par téléphone avant le 15. »</p></div>"
+        },
+        {
+            "id": "m2_q6",
+            "type": "quiz",
+            "title": "Action Requise",
+            "question": "Que doit faire l'abonné ?",
+            "options": [
+                "Attendre un nouveau passage.",
+                "Transmettre son relevé par téléphone.",
+                "Se rendre au siège social de l'entreprise."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le message est clair : la transmission doit se faire par téléphone avant la date limite.",
+            "xpReward": 15
+        },
+        {
+            "id": "m2_6",
+            "type": "theory",
+            "title": "Sect D : Compréhension Fine",
+            "content": "<p class='mb-6'>Ce paragraphe est issu d'un rapport sur l'urbanisme :</p><div class='p-6 bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 rounded-3xl text-sm leading-relaxed dark:text-slate-300 shadow-sm'><p>« Bien que le projet soit onéreux, son impact environnemental positif justifie l'investissement sur le long terme. Les opposants craignent toutefois une hausse des taxes locales. »</p></div>"
+        },
+        {
+            "id": "m2_q7",
+            "type": "quiz",
+            "title": "Argumentaire",
+            "question": "Quelle est la principale crainte des opposants au projet ?",
+            "options": [
+                "L'impact écologique.",
+                "Le coût et les taxes.",
+                "La durée des travaux."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le texte mentionne 'une hausse des taxes locales' comme crainte des opposants.",
+            "xpReward": 25
+        },
+        {
+            "id": "m2_7",
+            "type": "theory",
+            "title": "Sect B : Analyse Publicitaire",
+            "content": "<p class='mb-4'>Lisez ce message :</p><div class='p-4 bg-brand-50 dark:bg-brand-900/20 rounded-2xl text-xs text-brand-800 dark:text-brand-300 font-bold border border-brand-100 dark:border-brand-800 text-center italic'>« Bénéficiez de 50% de remise sur le deuxième article acheté. Offre valable jusqu'à demain 20h. »</div>"
+        },
+        {
+            "id": "m2_q8",
+            "type": "quiz",
+            "title": "Offre Commerciale",
+            "question": "Si j'achète un seul article, quel est mon rabais ?",
+            "options": [
+                "50%",
+                "0%",
+                "25%"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "La réduction s'applique UNIQUEMENT sur le deuxième article. Le premier reste au prix fort.",
+            "xpReward": 20
+        },
+        {
+            "id": "m2_8",
+            "type": "theory",
+            "title": "Sect C : Substitution lexicale",
+            "content": "<p class='mb-4 italic text-slate-500 text-sm'>« Le directeur a décliné notre offre. »</p><p class='text-slate-700 dark:text-slate-300 leading-relaxed text-sm'>Le verbe 'décliner' signifie ici : Refuser poliment.</p>"
+        },
+        {
+            "id": "m2_q9",
+            "type": "quiz",
+            "title": "Sens contextuel",
+            "question": "Sélectionnez le synonyme exact :",
+            "options": [
+                "A accepté",
+                "A rejeté",
+                "A modifié"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Décliner une offre ou une invitation signifie ne pas l'accepter.",
+            "xpReward": 20
+        },
+        {
+            "id": "m2_9",
+            "type": "theory",
+            "title": "Sect B : Les Petites Annonces (Emploi)",
+            "content": "<p class='mb-4'>Lisez cette offre d'emploi :</p><div class='p-6 bg-slate-900 border-t-4 border-brand-500 rounded-3xl text-sm leading-relaxed text-slate-100 shadow-xl mb-4 italic leading-relaxed'><p>« Cherchons comptable diplômé, min. 5 ans d'expérience. Maîtrise de l'anglais indispensable. Poste à pourvoir immédiatement à Montréal. »</p></div>"
+        },
+        {
+            "id": "m2_q10",
+            "type": "quiz",
+            "title": "Profil Recherché",
+            "question": "Lequel de ces candidats correspond à l'offre ?",
+            "options": [
+                "Un débutant motivé parlant anglais.",
+                "Un expert bilingue avec 10 ans d'expérience.",
+                "Un comptable diplômé ne parlant que français."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "L'offre exige l'anglais et au moins 5 ans d'expérience.",
+            "xpReward": 15
+        },
+        {
+            "id": "m2_10",
+            "type": "theory",
+            "title": "Sect B : Avis de Travaux",
+            "content": "<p class='mb-4'>Lisez ce mot dans le hall :</p><div class='p-5 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-2xl text-red-900 dark:text-red-300 italic mb-4 leading-relaxed'><p>« Coupure d'eau prévue mardi de 14h à 17h pour entretien annuel des canalisations. »</p></div>"
+        },
+        {
+            "id": "m2_q11",
+            "type": "quiz",
+            "title": "Gestion du quotidien",
+            "question": "Pourrez-vous prendre une douche à 15h ce mardi ?",
+            "options": [
+                "Oui, la coupure est courte.",
+                "Non, l'eau sera coupée.",
+                "Oui, si j'habite au rez-de-chaussée."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "La coupure dure de 14h à 17h.",
+            "xpReward": 10
+        },
+        {
+            "id": "m2_11",
+            "type": "theory",
+            "title": "Sect C : Cohérence Textuelle (Transitions)",
+            "content": "<p class='mb-4'>Identifiez le mot de liaison manquant :</p><div class='p-6 bg-slate-100 dark:bg-slate-800 rounded-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 italic shadow-sm mb-4'><p>« Le projet a été retardé. [...], les objectifs finaux restent inchangés. »</p></div>"
+        },
+        {
+            "id": "m2_q12",
+            "type": "quiz",
+            "title": "Connecteur Logique",
+            "question": "Quel mot s'insère ici ?",
+            "options": [
+                "En effet",
+                "Toutefois",
+                "C'est pourquoi"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "'Toutefois' exprime une opposition/nuance par rapport au retard.",
+            "xpReward": 25
+        },
+        {
+            "id": "m2_12",
+            "type": "theory",
+            "title": "Sect D : Analyse d'Opinion",
+            "content": "<p class='mb-4'>Extrait d'un éditorial :</p><div class='p-6 bg-white dark:bg-slate-800 border-l-4 border-brand-500 rounded-2xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 mb-4 shadow-sm'><p>« Alors que certains prônent le retour au papier, le tout-numérique semble inéluctable. C'est une chance pour l'accès universel au savoir, malgré les risques de sécurité. »</p></div>"
+        },
+        {
+            "id": "m2_q13",
+            "type": "quiz",
+            "title": "Point de vue",
+            "question": "Quelle est l'opinion de l'auteur sur le numérique ?",
+            "options": [
+                "Globalement positive mais nuancée.",
+                "Totalement hostile.",
+                "Indifférente."
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Il le qualifie de 'chance' (positif) mais mentionne les 'risques' (nuance).",
+            "xpReward": 30
+        },
+        {
+            "id": "m2_13",
+            "type": "theory",
+            "title": "Sect B : Règlement Intérieur",
+            "content": "<p class='mb-4'>Extrait du règlement :</p><div class='p-6 bg-slate-50 dark:bg-slate-800 rounded-3xl text-xs leading-relaxed text-slate-500 dark:text-slate-400 mb-4 italic'><p>« Il est strictement interdit de fumer ou de vapoter dans l'enceinte des bureaux, y compris dans les espaces extérieurs privatifs. »</p></div>"
+        },
+        {
+            "id": "m2_q14",
+            "type": "quiz",
+            "title": "Réglementation",
+            "question": "Où peut-on vapoter selon ce texte ?",
+            "options": [
+                "Sur la terrasse privée des bureaux.",
+                "À l'extérieur de l'enceinte de l'entreprise.",
+                "Dans les bureaux individuels."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Toute l'enceinte (intérieur et espaces extérieurs privatifs) est exclue.",
+            "xpReward": 15
+        },
+        {
+            "id": "m2_14",
+            "type": "theory",
+            "title": "Sect C : Chronologie Historique",
+            "content": "<p class='mb-4'>Remettez ces faits dans l'ordre :</p><ol class='space-y-2 text-sm text-slate-600 dark:text-slate-400 list-decimal list-inside'><li>Le monument fut inauguré en 1889.</li><li>Sa construction dura deux ans.</li><li>Les plans furent validés par le comité dès 1886.</li></ol>"
+        },
+        {
+            "id": "m2_q15",
+            "type": "quiz",
+            "title": "Logique temporelle",
+            "question": "Quel est l'ordre correct ?",
+            "options": [
+                "3 - 2 - 1",
+                "1 - 2 - 3",
+                "2 - 3 - 1"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Validation (3) -> Travaux (2) -> Inauguration (1).",
+            "xpReward": 25
+        },
+        {
+            "id": "m2_15",
+            "type": "theory",
+            "title": "Sect A : Consignes Scolaires",
+            "content": "<p class='mb-4'>Lu dans un carnet de correspondance :</p><div class='p-5 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-2xl text-blue-900 dark:text-blue-300 italic mb-4 leading-relaxed'><p>« La réunion parents-professeurs initialement prévue vendredi est décalée au lundi suivant à 18h. »</p></div>"
+        },
+        {
+            "id": "m2_q16",
+            "type": "quiz",
+            "title": "Emploi du temps",
+            "question": "Quand aura lieu la réunion ?",
+            "options": [
+                "Le vendredi.",
+                "Le lundi de la semaine d'après.",
+                "Ce lundi à l'aube."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "'Lundi suivant' signifie le premier lundi après la date initiale.",
+            "xpReward": 10
+        },
+        {
+            "id": "m2_q17",
+            "type": "quiz",
+            "title": "Atmosphère",
+            "question": "Comment se sent probablement le personnage ?",
+            "options": [
+                "Accompagné et serein.",
+                "Seul et dans l'attente.",
+                "Effrayé par la voile."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Les mots 'scrutait', 'seul', 'silence', 'île' suggèrent la solitude et l'attente d'un secours ou d'une arrivée.",
+            "xpReward": 40
+        },
+        {
+            "id": "m2_17",
+            "type": "theory",
+            "title": "Sect B : Courriel Formel",
+            "content": "<p class='mb-4'>Objet : Candidature au poste de graphiste.</p><div class='p-6 bg-slate-50 dark:bg-slate-800 rounded-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 italic mb-4 shadow-sm'><p>« Suite à votre annonce, je vous adresse mon CV. Je suis disponible pour un entretien dès lundi. »</p></div>"
+        },
+        {
+            "id": "m2_q18",
+            "type": "quiz",
+            "title": "But du courriel",
+            "question": "Pourquoi la personne écrit-elle ?",
+            "options": [
+                "Pour commander du matériel.",
+                "Pour postuler à un emploi.",
+                "Pour démissionner."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le mot 'Candidature' et l'envoi de 'CV' indiquent une recherche d'emploi.",
+            "xpReward": 15
+        },
+        {
+            "id": "m2_18",
+            "type": "theory",
+            "title": "Sect C : Cohésion - Chasse à l'intruse",
+            "content": "<p class='mb-4'>Lequel de ces éléments ne traite pas du sujet principal ?</p><div class='space-y-2 p-4 bg-slate-100 dark:bg-slate-900 rounded-2xl'><p>A) Le soleil brille sur la côte.</p><p>B) Les vacanciers profitent de la plage.</p><p>C) La bourse a chuté de 2%.</p></div>"
+        },
+        {
+            "id": "m2_q19",
+            "type": "quiz",
+            "title": "Intrus Sémantique",
+            "question": "Quelle phrase (A, B ou C) est l'intruse ?",
+            "options": [
+                "A",
+                "B",
+                "C"
+            ],
+            "correctAnswerIndex": 2,
+            "explanation": "La phrase C traite d'économie, alors que A et B traitent de vacances/météo.",
+            "xpReward": 20
+        },
+        {
+            "id": "m2_19",
+            "type": "theory",
+            "title": "Sect D : Texte Scientifique (Vulgarisation)",
+            "content": "<p class='mb-4'>« L'intelligence artificielle, loin de supplanter l'humain, doit être vue comme un outil d'augmentation de nos capacités cognitives. »</p>"
+        },
+        {
+            "id": "m2_q20",
+            "type": "quiz",
+            "title": "Vision de l'IA",
+            "question": "Quelle est la vision de l'auteur sur l'IA ?",
+            "options": [
+                "Elle va remplacer totalement l'homme.",
+                "Elle est un complément à l'intelligence humaine.",
+                "Elle est dangereuse pour la civilisation."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "L'expression 'outil d'augmentation' confirme le rôle complémentaire.",
+            "xpReward": 35
+        },
+        {
+            "id": "m2_20",
+            "type": "theory",
+            "title": "Sect B : Note Interne d'Entreprise",
+            "content": "<p class='mb-4 italic text-slate-500'>« Note à tous les employés : Le port du badge est obligatoire pour accéder au parking souterrain. »</p>"
+        },
+        {
+            "id": "m2_q21",
+            "type": "quiz",
+            "title": "Sécurité Entreprise",
+            "question": "Où est exigé le port du badge ?",
+            "options": [
+                "Dans l'ascenseur.",
+                "À l'entrée du parking.",
+                "À la cafétéria."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le texte spécifie 'accéder au parking souterrain'.",
+            "xpReward": 10
+        }
+    ]
+}

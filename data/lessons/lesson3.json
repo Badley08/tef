@@ -1,0 +1,428 @@
+{
+    "id": "lesson3",
+    "module": 3,
+    "title": "Module 3 : Compréhension Orale (CO)",
+    "description": "Affinez votre oreille pour les pièges du discours Master-FR.",
+    "steps": [
+        {
+            "id": "m3_intro",
+            "type": "theory",
+            "title": "Sect A : Discrimination phonétique",
+            "content": "<p class='mb-6'>Écoutez attentivement les paires minimales :</p><div class='grid grid-cols-2 gap-4'><div class='p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 font-bold dark:text-white uppercase tracking-widest text-[10px] text-center italic leading-tight shadow-sm'>Poisson [pwasɔ̃]</div><div class='p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 font-bold dark:text-white uppercase tracking-widest text-[10px] text-center italic leading-tight shadow-sm'>Poison [pwazɔ̃]</div></div>"
+        },
+        {
+            "id": "m3_q1",
+            "type": "quiz",
+            "title": "Phonétique S/Z",
+            "question": "On dit : 'Le dessert' (sucre) ou 'Le désert' (sable) ?",
+            "options": [
+                "Dessert : [dezɛr]",
+                "Dessert : [desɛr]",
+                "C'est la même chose."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Double S se prononce [s]. Un seul S entre deux voyelles se prononce [z].",
+            "xpReward": 10
+        },
+        {
+            "id": "m3_1",
+            "type": "theory",
+            "title": "Sect A : Identification d'images",
+            "content": "<p class='mb-4'>Lisez ce script audio fictif :</p><div class='p-6 bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-400 rounded-2xl font-mono text-slate-800 dark:text-blue-100 shadow-inner mb-4 italic leading-relaxed'>« Prenez la troisième rue à droite, face à la boulangerie. »</div>"
+        },
+        {
+            "id": "m3_q2",
+            "type": "quiz",
+            "title": "Localisation spatiale",
+            "question": "Où se trouve la personne ?",
+            "options": [
+                "À gauche de l'église.",
+                "En face d'un commerce de pain.",
+                "Derrière le parc."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le repère est la 'boulangerie', qui est un commerce de pain.",
+            "xpReward": 15
+        },
+        {
+            "id": "m3_2",
+            "type": "theory",
+            "title": "Sect B : Messages Radio / Téléphone",
+            "content": "<p class='mb-4'>Script audio :</p><div class='p-6 bg-slate-100 dark:bg-slate-800 rounded-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 italic shadow-sm mb-4'><p>« Allô Julie ? C'est Marc. Je suis bloqué dans le train. Je ne serai pas là pour le dîner. »</p></div>"
+        },
+        {
+            "id": "m3_q3",
+            "type": "quiz",
+            "title": "Message Téléphonique",
+            "question": "Quel est le motif de l'appel ?",
+            "options": [
+                "Une demande de rendez-vous.",
+                "Une excuse pour une absence future.",
+                "Une plainte sur la SNCF."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Marc prévient qu'il ne sera pas présent pour le repas prévu.",
+            "xpReward": 20
+        },
+        {
+            "id": "m3_3",
+            "type": "theory",
+            "title": "Sect B : Les Sondages (L'Appartenance)",
+            "content": "<p class='mb-4'>Analysez cette opinion :</p><div class='p-6 bg-slate-900 rounded-3xl text-green-400 shadow-2xl mb-4 italic leading-relaxed text-center font-bold'>« Je pense que l'écologie est la priorité de notre siècle. »</div>"
+        },
+        {
+            "id": "m3_q4",
+            "type": "quiz",
+            "title": "Identification Sondage",
+            "question": "Dans quel sondage cette phrase pourrait-elle être classée ?",
+            "options": [
+                "Économie mondiale",
+                "Protection Environnementale",
+                "Mode et Beauté"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "L'écologie est directement liée à l'environnement.",
+            "xpReward": 25
+        },
+        {
+            "id": "m3_4",
+            "type": "theory",
+            "title": "Sect C : Chroniques Radio",
+            "content": "<p class='mb-4'>Script audio complexe :</p><div class='p-6 bg-white dark:bg-slate-800 border-2 border-slate-100 dark:border-slate-700 rounded-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 italic shadow-md mb-4'><p>« Malgré une météo capricieuse, le festival de musique a accueilli plus de 50 000 spectateurs cette année. »</p></div>"
+        },
+        {
+            "id": "m3_q5",
+            "type": "quiz",
+            "title": "Analyse de Succès",
+            "question": "Quel a été l'impact de la météo sur la fréquentation ?",
+            "options": [
+                "L'événement a été annulé par précaution.",
+                "Le public a répondu présent malgré les conditions.",
+                "La pluie a réduit le nombre de visiteurs par deux."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le mot 'Malgré' indique que le mauvais temps n'a pas empêché le succès de l'événement.",
+            "xpReward": 30
+        },
+        {
+            "id": "m3_5",
+            "type": "theory",
+            "title": "Sect B : Avis de consomateurs",
+            "content": "<p class='mb-4'>Échantillon de voix :</p><div class='p-5 bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800 rounded-2xl italic text-orange-900 dark:text-orange-400 mb-4 leading-relaxed'><p>« Ah non ! Ce produit est de très mauvaise qualité. Je regrette mon achat. »</p></div>"
+        },
+        {
+            "id": "m3_q6",
+            "type": "quiz",
+            "title": "Identification Sentiment",
+            "question": "Quelle est l'opinion de la personne ?",
+            "options": [
+                "Très favorable",
+                "Mitigée",
+                "Défavorable"
+            ],
+            "correctAnswerIndex": 2,
+            "explanation": "Les expressions 'mauvaise qualité' et 'regrette' indiquent un avis négatif.",
+            "xpReward": 10
+        },
+        {
+            "id": "m3_6",
+            "type": "theory",
+            "title": "Sect D : Interviews / Débats",
+            "content": "<p class='mb-4'>Extrait d'un débat :</p><div class='p-6 bg-slate-100 dark:bg-slate-800 border-l-4 border-brand-500 rounded-2xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 italic mb-4 shadow-sm'><p>« Certes, le télétravail offre plus de flexibilité, mais il peut aussi isoler certains employés. On ne peut pas ignorer ce risque social. »</p></div>"
+        },
+        {
+            "id": "m3_q7",
+            "type": "quiz",
+            "title": "Nuances d'opinion",
+            "question": "Quelle est la position du locuteur sur le télétravail ?",
+            "options": [
+                "Il est totalement opposé à cette pratique.",
+                "Il voit des avantages mais souligne un inconvénient.",
+                "Il encourage car cela supprime tout isolement."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le 'Certes... mais' exprime une concession suivie d'une nuance (l'isolement).",
+            "xpReward": 35
+        },
+        {
+            "id": "m3_7",
+            "type": "theory",
+            "title": "Sect B : Annonces d'aéroport",
+            "content": "<p class='mb-4'>Script audio urgent :</p><div class='p-5 bg-red-100 dark:bg-red-900/40 border border-red-500 rounded-3xl text-red-900 dark:text-red-300 font-bold italic shadow-xl mb-4 italic leading-relaxed'>« Les passagers du vol AF 432 sont priés de se rendre immédiatement à la porte G6. »</div>"
+        },
+        {
+            "id": "m3_q8",
+            "type": "quiz",
+            "title": "Annonce de Transport",
+            "question": "Que doivent faire les passagers ?",
+            "options": [
+                "Prendre un taxi.",
+                "Changer de terminal.",
+                "Embarquer ou se présenter au point de contrôle de la porte G6."
+            ],
+            "correctAnswerIndex": 2,
+            "explanation": "La mention 'porte G6' indique une zone d'embarquement précise.",
+            "xpReward": 15
+        },
+        {
+            "id": "m3_8",
+            "type": "theory",
+            "title": "Sect C : Informations Météo",
+            "content": "<p class='mb-4'>Enregistrement météo :</p><div class='p-6 bg-slate-800 text-slate-100 rounded-3xl shadow-xl italic leading-relaxed text-sm mb-4'><p>« Des orages sont attendus sur le massif central dès ce soir. Prudence si vous randonnez. »</p></div>"
+        },
+        {
+            "id": "m3_q9",
+            "type": "quiz",
+            "title": "Alerte Météo",
+            "question": "À qui s'adresse principalement cette fiche d'information ?",
+            "options": [
+                "Aux automobilistes du nord.",
+                "Aux pratiquants de sports en plein air (randonnée).",
+                "Aux agriculteurs de la plaine."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "La mention directe 'si vous randonnez' cible les marcheurs en montagne.",
+            "xpReward": 20
+        },
+        {
+            "id": "m3_9",
+            "type": "theory",
+            "title": "Sect B : Annonces de Supermarché",
+            "content": "<p class='mb-4'>Script audio :</p><div class='p-6 bg-slate-900 border-t-4 border-yellow-500 rounded-3xl text-sm leading-relaxed text-slate-100 shadow-xl mb-4 italic leading-relaxed'><p>« Exceptionnel aujourd'hui : 30% de remise immédiate sur tout le rayon boucherie. Profitez-en ! »</p></div>"
+        },
+        {
+            "id": "m3_q10",
+            "type": "quiz",
+            "title": "Promotion Commerciale",
+            "question": "Quel rayon est concerné par la promotion ?",
+            "options": [
+                "Légumes et fruits",
+                "Viandes et charcuterie",
+                "Produits laitiers"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "La 'boucherie' concerne les viandes.",
+            "xpReward": 10
+        },
+        {
+            "id": "m3_10",
+            "type": "theory",
+            "title": "Sect B : Messages d'Accueil Téléphonique",
+            "content": "<p class='mb-4'>Répondeur :</p><div class='p-5 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-2xl text-blue-900 dark:text-blue-300 italic mb-4 leading-relaxed'><p>« Vous êtes chez Monsieur et Madame Martin. Nous sommes en vacances jusqu'au 15 août. Laissez un message. »</p></div>"
+        },
+        {
+            "id": "m3_q11",
+            "type": "quiz",
+            "title": "Disponibilité",
+            "question": "Peut-on parler directement aux Martin aujourd'hui (le 10 août) ?",
+            "options": [
+                "Oui, car ils sont chez eux.",
+                "Non, ils ne sont pas disponibles.",
+                "Seulement s'ils écoutent le répondeur en direct."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Ils sont en vacances jusqu'au 15 août.",
+            "xpReward": 10
+        },
+        {
+            "id": "m3_11",
+            "type": "theory",
+            "title": "Sect C : Flash Info Radio",
+            "content": "<p class='mb-4'>Script audio :</p><div class='p-6 bg-slate-100 dark:bg-slate-800 rounded-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 italic shadow-sm mb-4'><p>« Un incident technique sur la ligne A du métro provoque des retards de 15 minutes. Les bus de substitution sont déjà en place. »</p></div>"
+        },
+        {
+            "id": "m3_q12",
+            "type": "quiz",
+            "title": "Information Transport",
+            "question": "Que recommande-t-on implicitement aux passagers pressés ?",
+            "options": [
+                "D'attendre sur le quai du métro.",
+                "D'utiliser les bus mis à disposition.",
+                "De rentrer chez eux."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Les bus de substitution sont là pour compenser les retards du métro.",
+            "xpReward": 25
+        },
+        {
+            "id": "m3_12",
+            "type": "theory",
+            "title": "Sect D : Débat en cours (Inférence)",
+            "content": "<p class='mb-4 italic text-slate-500'>« Je trouve regrettable que l'on privilégie toujours l'asphalte au détriment des pistes cyclables en centre-ville. »</p>"
+        },
+        {
+            "id": "m3_q13",
+            "type": "quiz",
+            "title": "Opinion Urbanisme",
+            "question": "Quelle est la position du locuteur ?",
+            "options": [
+                "Il veut plus de routes pour les voitures.",
+                "Il prône une meilleure infrastructure pour les vélos.",
+                "Il est contre tout changement en ville."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le mot 'regrettable' et la comparaison asphalte/pistes cyclables indiquent son souhait pour plus de pistes.",
+            "xpReward": 35
+        },
+        {
+            "id": "m3_13",
+            "type": "theory",
+            "title": "Sect B : Enquêtes d'opinion (Culture)",
+            "content": "<p class='mb-4 italic text-slate-600 dark:text-slate-400'>« Pour moi, la lecture est un véritable voyage intérieur que je pratique tous les soirs avant de dormir. »</p>"
+        },
+        {
+            "id": "m3_q14",
+            "type": "quiz",
+            "title": "Identification Activité",
+            "question": "De quelle activité parle cette personne ?",
+            "options": [
+                "Le voyage à l'étranger",
+                "La lecture de livres",
+                "La méditation"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Elle cite la 'lecture' explicitement.",
+            "xpReward": 15
+        },
+        {
+            "id": "m3_14",
+            "type": "theory",
+            "title": "Sect C : Chroniques Gastronomiques",
+            "content": "<p class='mb-4'>Script audio :</p><div class='p-6 bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800 rounded-2xl italic text-orange-900 dark:text-orange-300 mb-4 shadow-sm'><p>« Ce petit restaurant de quartier ne paie pas de mine, mais sa cuisine est d'une finesse rare. Un incontournable ! »</p></div>"
+        },
+        {
+            "id": "m3_q15",
+            "type": "quiz",
+            "title": "Critique Culinaire",
+            "question": "Comment l'auteur décrit-il l'apparence du restaurant ?",
+            "options": [
+                "Luxueuse et imposante.",
+                "Modeste ou peu impressionnante ('ne paie pas de mine').",
+                "Moderne et épurée."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "L'expression 'ne paie pas de mine' signifie qu'un objet ou un lieu n'a pas un aspect extérieur remarquable.",
+            "xpReward": 25
+        },
+        {
+            "id": "m3_15",
+            "type": "theory",
+            "title": "Sect B : Annonces de gare",
+            "content": "<p class='mb-4 italic text-red-700 dark:text-red-400'>« Attention ! Le TGV n° 542 en provenance de Marseille entrera en gare voie 4. Éloignez-vous de la bordure du quai. »</p>"
+        },
+        {
+            "id": "m3_q16",
+            "type": "quiz",
+            "title": "Consigne de Sécurité",
+            "question": "Quelle action est demandée aux voyageurs ?",
+            "options": [
+                "De s'approcher du train.",
+                "De rester à distance de la voie ferrée.",
+                "De monter immédiatement dans le wagon."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Éloignez-vous de la bordure du quai.",
+            "xpReward": 10
+        },
+        {
+            "id": "m3_16",
+            "type": "theory",
+            "title": "Sect D : Analyse de ton (Interview)",
+            "content": "<p class='mb-4 italic text-slate-700 dark:text-slate-300'>« Franchement, je ne m'attendais pas à un tel accueil du public. C'est une immense surprise et une grande fierté pour toute l'équipe. »</p>"
+        },
+        {
+            "id": "m3_q17",
+            "type": "quiz",
+            "title": "Ton du locuteur",
+            "question": "Sur quel ton s'exprime la personne ?",
+            "options": [
+                "Déçu et amer.",
+                "Enthousiaste et reconnaissant.",
+                "Ironique et distant."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Les termes 'immense surprise' et 'grande fierté' traduisent de l'enthousiasme.",
+            "xpReward": 30
+        },
+        {
+            "id": "m3_17",
+            "type": "theory",
+            "title": "Sect C : Chroniques Scientifiques",
+            "content": "<p class='mb-4'>Script audio :</p><div class='p-6 bg-slate-50 dark:bg-slate-800 rounded-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300 italic mb-4 shadow-sm'><p>« La fonte des glaces s'accélère, mais des solutions technologiques émergent pour capturer le CO2 atmosphérique. »</p></div>"
+        },
+        {
+            "id": "m3_q18",
+            "type": "quiz",
+            "title": "Enjeux Climatiques",
+            "question": "Quel est le message principal ?",
+            "options": [
+                "Le réchauffement est inévitable et sans solution.",
+                "Il y a une urgence mais aussi des pistes d'espoir technologique.",
+                "La technologie est la seule cause du problème."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le contraste entre 's'accélère' (problème) et 'solutions émergent' (espoir) montre une vision nuancée.",
+            "xpReward": 25
+        },
+        {
+            "id": "m3_18",
+            "type": "theory",
+            "title": "Sect B : Messages d'information routière",
+            "content": "<p class='mb-4 italic text-slate-500'>« Attention automobilistes, un accident sur l'A1 ralentit la circulation vers le nord. Privilégiez l'itinéraire bis par la départementale. »</p>"
+        },
+        {
+            "id": "m3_q19",
+            "type": "quiz",
+            "title": "Conseil de Route",
+            "question": "Que suggère-t-on de faire ?",
+            "options": [
+                "De rester sur l'autoroute A1.",
+                "D'emprunter une route alternative (itinéraire bis).",
+                "De s'arrêter sur une aire de repos."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "L'itinéraire bis est recommandé pour éviter les bouchons.",
+            "xpReward": 15
+        },
+        {
+            "id": "m3_19",
+            "type": "theory",
+            "title": "Sect D : Débat sur l'art moderne",
+            "content": "<p class='mb-4'>Script audio :</p><div class='p-6 bg-slate-900 border-l-4 border-accent-500 rounded-2xl text-slate-100 italic leading-relaxed mb-4'><p>« Est-ce encore de l'art quand une machine produit des chefs-d'œuvre ? La question reste ouverte, mais l'émotion, elle, est bien réelle. »</p></div>"
+        },
+        {
+            "id": "m3_q20",
+            "type": "quiz",
+            "title": "Art et Technologie",
+            "question": "Quelle est la réflexion de l'auteur ?",
+            "options": [
+                "L'art machine n'a aucune valeur.",
+                "L'émotion ressentie valide la démarche artistique, même technologique.",
+                "Les machines ne doivent pas faire d'art."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Il place l'émotion comme critère de validité ('l'émotion est bien réelle').",
+            "xpReward": 35
+        },
+        {
+            "id": "m3_20",
+            "type": "theory",
+            "title": "Sect B : Annonces Culturelles",
+            "content": "<p class='mb-4 italic text-slate-700 dark:text-slate-300'>« Le musée sera exceptionnellement ouvert gratuitement ce dimanche à l'occasion des Journées du Patrimoine. »</p>"
+        },
+        {
+            "id": "m3_q21",
+            "type": "quiz",
+            "title": "Accès Culture",
+            "question": "Combien coûte l'entrée ce dimanche ?",
+            "options": [
+                "Le tarif habituel.",
+                "Rien (0€).",
+                "Moitié prix."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "C'est 'gratuit' ce dimanche.",
+            "xpReward": 10
+        }
+    ]
+}

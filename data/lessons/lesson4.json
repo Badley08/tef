@@ -1,0 +1,351 @@
+{
+    "id": "lesson4",
+    "module": 4,
+    "title": "Module 4 : Lexique et Structure (LS)",
+    "description": "Maîtrisez la grammaire et le vocabulaire avancé du Master-FR.",
+    "steps": [
+        {
+            "id": "m4_intro",
+            "type": "theory",
+            "title": "Sect A : Grammaire (Syntactique)",
+            "content": "<p class='mb-6'>Au Master-FR, nous traquons les fautes courantes de conjugaison et d'accords :</p><div class='p-6 bg-slate-900 border-l-4 border-brand-500 rounded-2xl text-slate-100 shadow-xl mb-4 italic leading-relaxed'><p>« Hier, elle s'est [lavé/lavée] les mains. »</p></div><div class='p-4 bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-xl mb-2 italic text-xs text-slate-600 dark:text-yellow-400'><p>Règle : Pour 'se laver les mains', l'objet (mains) est après le verbe. Pas d'accord !</p></div>"
+        },
+        {
+            "id": "m4_q1",
+            "type": "quiz",
+            "title": "Accord du Participe",
+            "question": "Choisissez la bonne forme :",
+            "options": [
+                "Elle s'est lavé.",
+                "Elle s'est lavée.",
+                "Elle s'est lavés."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Ici, 'se' (elle-même) est COD et placé avant. On accorde : lavée.",
+            "xpReward": 10
+        },
+        {
+            "id": "m4_1",
+            "type": "theory",
+            "title": "Sect B : Lexique (Synonymie)",
+            "content": "<p class='mb-4'>Trouvez le synonyme le plus précis dans ce contexte formel :</p><div class='p-6 bg-blue-50 dark:bg-blue-900/20 rounded-2xl text-slate-800 dark:text-blue-100 border border-blue-200 dark:border-blue-800 mb-4 italic leading-relaxed shadow-sm'><p>« Cet avocat est très disert. »</p></div>"
+        },
+        {
+            "id": "m4_q2",
+            "type": "quiz",
+            "title": "Vocabulaire Avancé",
+            "question": "Que signifie 'disert' ?",
+            "options": [
+                "Éloquent, qui parle avec facilité.",
+                "Silencieux et timide.",
+                "Spécialiste du désert."
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Être disert signifie avoir une expression facile et élégante.",
+            "xpReward": 20
+        },
+        {
+            "id": "m4_2",
+            "type": "theory",
+            "title": "Sect C : Identification d'erreurs (Standard)",
+            "content": "<p class='mb-4'>Une des sections souligne une faute dans cette phrase :</p><div class='p-4 text-xs font-bold bg-slate-100 dark:bg-slate-900/50 rounded-2xl border border-slate-200 dark:border-slate-800 leading-relaxed dark:text-slate-400 mb-4 uppercase tracking-widest text-center'>« Malgré (A) qu'il (B) pleuve (C), nous sortirons (D). »</div>"
+        },
+        {
+            "id": "m4_q3",
+            "type": "quiz",
+            "title": "Chasse aux Fautes",
+            "question": "Quelle partie est incorrecte selon le bon français (Académie) ?",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "On dit 'Bien qu'il pleuve' ou 'Malgré la pluie'. 'Malgré que' est considéré comme une erreur syntaxique courante même si tolérée à l'oral.",
+            "xpReward": 25
+        },
+        {
+            "id": "m4_3",
+            "type": "theory",
+            "title": "Sect D : Reformulation",
+            "content": "<p class='mb-4'>Lisez la phrase source :</p><div class='p-6 bg-slate-800 text-slate-100 rounded-3xl shadow-xl italic leading-relaxed text-sm mb-4'><p>« Il a fallu que je parte plus tôt pour ne pas rater mon train. »</p></div>"
+        },
+        {
+            "id": "m4_q4",
+            "type": "quiz",
+            "title": "Reformulation Logique",
+            "question": "Quelle phrase a le même sens ?",
+            "options": [
+                "Je suis parti tôt car j'ai raté mon train.",
+                "Mon train était en avance, j'ai dû me dépêcher.",
+                "Je suis parti plus tôt afin d'attraper mon train."
+            ],
+            "correctAnswerIndex": 2,
+            "explanation": "L'idée est d'exprimer le but (pour ne pas rater = afin d'attraper).",
+            "xpReward": 30
+        },
+        {
+            "id": "m4_4",
+            "type": "theory",
+            "title": "Le Subjonctif (Cas tordus)",
+            "content": "<p class='mb-4'>N'oubliez pas que certains verbes de sentiment appellent le subjonctif :</p><div class='p-5 bg-brand-50 dark:bg-brand-900/20 border border-brand-200 dark:border-brand-800 rounded-2xl text-brand-900 dark:text-brand-300 italic mb-4 leading-relaxed'><p>« Je crains qu'il ne [vient/vienne]. » (Le 'ne' explétif n'est pas une négation !)</p></div>"
+        },
+        {
+            "id": "m4_q5",
+            "type": "quiz",
+            "title": "Mode Subjonctif",
+            "question": "Complétez : 'Il semble que vous ______ raison.'",
+            "options": [
+                "avez",
+                "ayez",
+                "aurez"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "'Il semble que' exprime une probabilité pondérée qui exige souvent le subjonctif.",
+            "xpReward": 15
+        },
+        {
+            "id": "m4_5",
+            "type": "theory",
+            "title": "Homophones et Orthographe",
+            "content": "<p class='mb-4'>Ne confondez pas :</p><ul class='space-y-3'><li class='p-4 bg-slate-50 dark:bg-slate-800 rounded-xl flex items-center'><span class='font-black text-brand-600 mr-4'>Davantage</span><span>Plus (adverbe)</span></li><li class='p-4 bg-slate-50 dark:bg-slate-800 rounded-xl flex items-center'><span class='font-black text-brand-600 mr-4'>D'avantages</span><span>Des bénéfices (nom au pluriel)</span></li></ul>"
+        },
+        {
+            "id": "m4_q6",
+            "type": "quiz",
+            "title": "Orthographe d'usage",
+            "question": "Phrase : 'Ce poste offre ______ financiers.'",
+            "options": [
+                "davantage",
+                "d'avantages",
+                "d'avantaje"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "On parle ici de bénéfices (avantages au pluriel).",
+            "xpReward": 10
+        },
+        {
+            "id": "m4_6",
+            "type": "theory",
+            "title": "La Voix Passive",
+            "content": "<p class='mb-4 italic text-slate-500'>Active : « Le chat mange la souris. »</p><p class='text-slate-700 dark:text-slate-300 leading-relaxed font-bold'>Passive : « La souris est mangée par le chat. »</p>"
+        },
+        {
+            "id": "m4_q7",
+            "type": "quiz",
+            "title": "Voix Passive",
+            "question": "Transformez : 'On a construit ce château en 1240.'",
+            "options": [
+                "Ce château a été construit en 1240.",
+                "Ce château est construit par on.",
+                "On construisit ce château."
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Le complément d'objet devient le sujet réel de l'action subie.",
+            "xpReward": 25
+        },
+        {
+            "id": "m4_7",
+            "type": "theory",
+            "title": "Les Adjectifs de Couleur",
+            "content": "<p class='mb-4'>Règles d'accord :</p><div class='p-6 bg-slate-800 text-orange-200 border-2 border-slate-700 rounded-3xl leading-relaxed italic shadow-xl mb-4 italic leading-relaxed'><p>« Des chaussures marron (invariable car fruit). » <br> « Des robes bleues (s'accorde car adjectif pur). »</p></div>"
+        },
+        {
+            "id": "m4_q8",
+            "type": "quiz",
+            "title": "Accord Couleur",
+            "question": "Quelle phrase est correctement écrite ?",
+            "options": [
+                "J'ai acheté deux chemises oranges.",
+                "J'ai acheté deux chemises orange.",
+                "J'ai acheté deux chemises bordeauxes."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Les couleurs issues de noms de fruits/fleurs (orange, marron, bordeaux) sont le plus souvent invariables.",
+            "xpReward": 20
+        },
+        {
+            "id": "m4_8",
+            "type": "theory",
+            "title": "Le Conditionnel vs Futur",
+            "content": "<p class='mb-4'>Attention à la terminaison 'rai' vs 'rais' :</p><ul class='space-y-4'><li class='p-4 bg-slate-50 dark:bg-slate-800 border-l-4 border-blue-500 rounded-xl'><p class='font-bold dark:text-white'>Futur (Demain) :</p><p class='text-sm text-slate-600 dark:text-slate-400 italic'>« J'irai vous voir. »</p></li><li class='p-4 bg-slate-50 dark:bg-slate-800 border-l-4 border-yellow-500 rounded-xl'><p class='font-bold dark:text-white'>Conditionnel (Si possible) :</p><p class='text-sm text-slate-600 dark:text-slate-400 italic'>« J'irais bien vous voir... »</p></li></ul>"
+        },
+        {
+            "id": "m4_q9",
+            "type": "quiz",
+            "title": "Concordance des Temps",
+            "question": "Si j'avais le temps, je ______ avec vous.",
+            "options": [
+                "partirai",
+                "partirais",
+                "pars"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Si + imparfait (avais) appelle le conditionnel présent (partirais).",
+            "xpReward": 15
+        },
+        {
+            "id": "m4_9",
+            "type": "theory",
+            "title": "Pronoms 'En' et 'Y'",
+            "content": "<p class='mb-4'>Règles de substitution :</p><ul class='space-y-4'><li class='p-4 bg-slate-50 dark:bg-slate-800 border-l-4 border-green-500 rounded-xl'><p class='font-bold dark:text-white'>En :</p><p class='text-sm text-slate-600 dark:text-slate-400 italic'>Remplace 'de + nom' (quantité, provenance). Ex: 'J'en veux'.</p></li><li class='p-4 bg-slate-50 dark:bg-slate-800 border-l-4 border-purple-500 rounded-xl'><p class='font-bold dark:text-white'>Y :</p><p class='text-sm text-slate-600 dark:text-slate-400 italic'>Remplace 'à + lieu/chose'. Ex: 'J'y vais'.</p></li></ul>"
+        },
+        {
+            "id": "m4_q10",
+            "type": "quiz",
+            "title": "Usage de 'Y'",
+            "question": "Il pense ______ son avenir.",
+            "options": [
+                "en",
+                "le",
+                "à",
+                "y"
+            ],
+            "correctAnswerIndex": 3,
+            "explanation": "Penser à quelque chose -> Il y pense.",
+            "xpReward": 20
+        },
+        {
+            "id": "m4_10",
+            "type": "theory",
+            "title": "Les Prépositions de Lieu",
+            "content": "<p class='mb-4'>Ne confondez pas :</p><div class='grid grid-cols-2 gap-4'><div class='p-4 bg-slate-900 rounded-2xl text-white text-xs'>À + Ville (À Paris)</div><div class='p-4 bg-slate-900 rounded-2xl text-white text-xs'>En + Pays fém. (En France)</div><div class='p-4 bg-slate-900 rounded-2xl text-white text-xs'>Au + Pays masc. (Au Canada)</div><div class='p-4 bg-slate-900 rounded-2xl text-white text-xs'>Aux + Pluriel (Aux USA)</div></div>"
+        },
+        {
+            "id": "m4_q11",
+            "type": "quiz",
+            "title": "Prépositions Pays",
+            "question": "Je vais ______ Japon cet été.",
+            "options": [
+                "en",
+                "à",
+                "au",
+                "aux"
+            ],
+            "correctAnswerIndex": 2,
+            "explanation": "Japon est un nom de pays masculin singulier.",
+            "xpReward": 10
+        },
+        {
+            "id": "m4_11",
+            "type": "theory",
+            "title": "Faux-amis (Anglais/Français)",
+            "content": "<p class='mb-4'>Attention aux pièges Master-FR :</p><div class='p-6 bg-red-50 dark:bg-red-900/10 border-2 border-red-200 rounded-3xl text-sm leading-relaxed mb-4 italic'><p>« Actuellement » signifie 'en ce moment' (Now), pas 'réellement' (Actually).</p><p class='mt-2'>« Éventuellement » signifie 'peut-être' (Possibly), pas 'finalement' (Eventually).</p></div>"
+        },
+        {
+            "id": "m4_q12",
+            "type": "quiz",
+            "title": "Lexique Traître",
+            "question": "Comment dire 'Actually' en bon français ?",
+            "options": [
+                "Actuellement",
+                "En fait",
+                "Éventuellement"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Actuellement = Right now. En fait/Réellement = Actually.",
+            "xpReward": 25
+        },
+        {
+            "id": "m4_12",
+            "type": "theory",
+            "title": "Le Passé Simple (Reconnaissance)",
+            "content": "<p class='mb-4'>Utilisé dans les récits écrits formels :</p><div class='p-6 bg-slate-800 text-slate-100 rounded-3xl shadow-xl italic leading-relaxed text-sm mb-4'><p>« Il [fut/était] surpris de la nouvelle. Il [prit/prenait] son chapeau et [sortit/sortait]. »</p></div>"
+        },
+        {
+            "id": "m4_q13",
+            "type": "quiz",
+            "title": "Temps du Récit",
+            "question": "Complétez au passé simple : 'Ils ______ (être) ravis.'",
+            "options": [
+                "furent",
+                "étaient",
+                "ont été"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Furent est la 3e pers. du pluriel du verbe être au passé simple.",
+            "xpReward": 30
+        },
+        {
+            "id": "m4_13",
+            "type": "theory",
+            "title": "Négation complexe",
+            "content": "<p class='mb-4'>Au-delà de 'ne... pas' :</p><ul class='space-y-2'><li class='p-3 bg-slate-100 dark:bg-slate-800 rounded-lg'>Ne... plus (Arrêt)</li><li class='p-3 bg-slate-100 dark:bg-slate-800 rounded-lg'>Ne... jamais (Fréquence nulle)</li><li class='p-3 bg-slate-100 dark:bg-slate-800 rounded-lg'>Ne... guère (Presque pas)</li><li class='p-3 bg-slate-100 dark:bg-slate-800 rounded-lg'>Ne... point (Formel pour 'pas')</li></ul>"
+        },
+        {
+            "id": "m4_q14",
+            "type": "quiz",
+            "title": "Négation Littéraire",
+            "question": "Que signifie 'Il n'en sait guère plus' ?",
+            "options": [
+                "Il en sait beaucoup.",
+                "Il n'en sait presque pas plus.",
+                "Il ne veut pas savoir."
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "'Guère' exprime une quantité très faible, proche de zéro.",
+            "xpReward": 25
+        },
+        {
+            "id": "m4_14",
+            "type": "theory",
+            "title": "Le Gérondif",
+            "content": "<p class='mb-4'>Exprime la simultanéité ou la manière (En + participe présent) :</p><div class='p-4 bg-brand-50 dark:bg-brand-900/20 border border-brand-200 rounded-2xl font-bold text-center italic mb-4'><p>« Il s'est cassé la jambe [en skiant]. »</p></div>"
+        },
+        {
+            "id": "m4_q15",
+            "type": "quiz",
+            "title": "Formation Gérondif",
+            "question": "Elle travaille ______ de la musique.",
+            "options": [
+                "écoutant",
+                "en écoutant",
+                "en écoute"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Le gérondif nécessite la préposition 'en'.",
+            "xpReward": 15
+        },
+        {
+            "id": "m4_15",
+            "type": "theory",
+            "title": "Le Plus-que-parfait",
+            "content": "<p class='mb-4'>Exprime une action antérieure à une autre action passée :</p><div class='p-6 bg-slate-900 text-blue-300 rounded-2xl shadow-inner mb-4 italic'><p>« Quand je suis arrivé (PC), il était déjà parti (PQP). »</p></div>"
+        },
+        {
+            "id": "m4_q16",
+            "type": "quiz",
+            "title": "Antériorité",
+            "question": "Choisissez la forme correcte :",
+            "options": [
+                "J'avais fini mes devoirs avant ton appel.",
+                "J'ai fini mes devoirs avant ton appel.",
+                "Je finissais mes devoirs avant ton appel."
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Le PQP (avais fini) marque bien que l'action s'est terminée avant l'appel.",
+            "xpReward": 20
+        },
+        {
+            "id": "m4_16",
+            "type": "theory",
+            "title": "Registres de langue",
+            "content": "<p class='mb-4'>Identifiez le niveau de langue Master-FR :</p><div class='grid grid-cols-3 gap-2'><div class='p-3 bg-slate-100 dark:bg-slate-800 rounded font-bold text-[10px] text-center'>Soutenu : <br> Se vêtir</div><div class='p-3 bg-slate-100 dark:bg-slate-800 rounded font-bold text-[10px] text-center'>Courant : <br> S'habiller</div><div class='p-3 bg-slate-100 dark:bg-slate-800 rounded font-bold text-[10px] text-center'>Familier : <br> Se fringuer</div></div>"
+        },
+        {
+            "id": "m4_q17",
+            "type": "quiz",
+            "title": "Synonymes Stylistiques",
+            "question": "Lequel appartient au registre soutenu ?",
+            "options": [
+                "Bagnole",
+                "Voiture",
+                "Véhicule"
+            ],
+            "correctAnswerIndex": 2,
+            "explanation": "Véhicule est plus formel que voiture. Bagnole est familier.",
+            "xpReward": 15
+        }
+    ]
+}
